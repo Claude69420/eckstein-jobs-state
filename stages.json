@@ -382,7 +382,8 @@
       "stage": "poured",
       "asphalt": "done",
       "cleanup": "done",
-      "at": "2026-10-30T01:53:46Z",
+      "removed": true,
+      "at": "2026-12-22T19:12:38Z",
       "by": "iPhone app"
     },
     "709": {
@@ -417,7 +418,8 @@
       "cut": "done",
       "asphalt": "done",
       "cleanup": "done",
-      "at": "2026-10-30T02:07:25Z",
+      "removed": true,
+      "at": "2026-12-22T19:12:38Z",
       "by": "iPhone app"
     },
     "716": {
@@ -432,7 +434,8 @@
       "stage": "poured",
       "asphalt": "done",
       "cleanup": "done",
-      "at": "2026-10-30T01:53:53Z",
+      "removed": true,
+      "at": "2026-12-22T19:12:37Z",
       "by": "iPhone app"
     },
     "718": {
@@ -584,6 +587,21 @@
       "at": "2026-11-06T14:16:53Z",
       "by": "PC"
     },
+    "750": {
+      "removed": true,
+      "at": "2026-12-22T19:12:37Z",
+      "by": "iPhone app"
+    },
+    "751": {
+      "removed": true,
+      "at": "2026-12-22T19:12:36Z",
+      "by": "iPhone app"
+    },
+    "756": {
+      "removed": true,
+      "at": "2026-12-22T19:12:36Z",
+      "by": "iPhone app"
+    },
     "757": {
       "removed": true,
       "at": "2026-11-15T05:02:27Z",
@@ -592,6 +610,11 @@
     "758": {
       "stage": "poured",
       "at": "2026-11-15T05:02:20Z",
+      "by": "iPhone app"
+    },
+    "759": {
+      "removed": true,
+      "at": "2026-12-22T19:12:36Z",
       "by": "iPhone app"
     },
     "760": {
